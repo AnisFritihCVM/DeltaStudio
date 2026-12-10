@@ -324,6 +324,74 @@ th {
     grid-row: span 2;
 }
 
+.appel {
+    padding: 6vw 4vw;
+    text-align: center;
+    background-color: var(--couleur-surface);
+}
+
+.appel h1 {
+    font-size: 6vw;
+    margin: 0 0 2vw;
+}
+
+.appel p {
+    font-size: calc(0.75rem + 1vw);
+    margin: 0 0 3vw;
+}
+
+.appel .bouton {
+    font-size: calc(0.75rem + 0.5vw);
+    padding: 1.5vw 3vw;
+}
+
+.etapes {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.horaire {
+    display: grid;
+    grid-template-columns: 3rem repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+.horaire div {
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.reserve {
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+}
+
+.libre {
+    background-color: var(--couleur-surface);
+}
+
+.long {
+    grid-row: span 2;
+}
+
+.tuiles {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tuiles div {
+    flex: 1 1 10rem;
+    padding: 1.5rem;
+    text-align: center;
+    background-color: var(--couleur-surface);
+}
+
+.tuiles .alt {
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+}
+
 @media (min-width: 768px) {
     .page-grid .navbar {
         grid-template-columns: auto 1fr;
