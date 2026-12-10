@@ -92,3 +92,22 @@ section {
     color: var(--couleur-accent);
     text-decoration: underline;
 }
+
+
+.pied-de-page {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace);
+    padding: 2rem var(--espace);
+    background-color: var(--couleur-surface);
+}
+
+.zone {
+    flex: 1;
+    min-width: 12rem;
+
+    & ul {
+        list-style: none;
+        padding: 0;
+    }
+}
