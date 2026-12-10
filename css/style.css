@@ -199,6 +199,20 @@ section {
     object-fit: cover;
 }
 
+.equipe-layout {
+    display: flex;
+    gap: var(--espace);
+    padding: 2rem var(--espace);
+}
+
+aside {
+    display: none;
+}
+
+aside ul {
+    list-style: none;
+}
+
 @media (min-width: 768px) {
 
     .presentation {
@@ -214,6 +228,21 @@ section {
         flex: 1;
         order: -1;
         min-width: 0;
+    }
+
+    aside {
+        display: block;
+        width: var(--largeur-aside);
+    }
+
+    .equipe-contenu {
+        width: calc(100% - var(--largeur-aside) - var(--espace));
+    }
+}
+
+@media (min-width: 1200px) {
+    :root {
+        --largeur-aside: 16rem
     }
 }
 
