@@ -191,6 +191,7 @@ section {
 
 .cartes-services .carte {
     flex: 0 1 18rem;
+    transition: transform 0.3s;
 }
 
 .carte img {
@@ -239,6 +240,26 @@ aside ul {
     color: var(--couleur-rec);
     font-weight: bold;
     animation: clignote 1s infinite;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--couleur-surface);
+}
+
+th {
+    color: var(--couleur-accent);
+}
+
+.cartes-services .carte:hover {
+    transform: translateY(-0.5rem);
 }
 
 @media (min-width: 768px) {
