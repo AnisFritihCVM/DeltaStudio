@@ -166,6 +166,25 @@ section {
     }
 }
 
+.banniere {
+    position: relative;
+    height: 40vh;
+    padding: 0;
+}
+
+.banniere h1 {
+    position: absolute;
+    bottom: var(--espace);
+    left: var(--espace);
+}
+
+.banniere img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 53%;
+}
+
 @media (min-width: 768px) {
 
     .presentation {
