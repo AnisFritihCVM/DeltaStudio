@@ -1,0 +1,42 @@
+:root {
+    --couleur-fond: #0e0f12;
+    --couleur-surface: #1b1d22;
+    --couleur-texte: #ecedef;
+    --couleur-texte-doux: #9a9ea6;
+    --couleur-accent: #4fd1e8;
+    --couleur-rec: #e5383b;
+    --hauteur-entete: 4rem;
+    --largeur-aside: 12rem;
+    --espace: 1.5rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+a {
+    color: var(--couleur-accent);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 2rem var(--espace);
+}
