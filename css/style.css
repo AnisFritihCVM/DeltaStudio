@@ -3,7 +3,7 @@
     --couleur-surface: #1b1d22;
     --couleur-texte: #ecedef;
     --couleur-texte-doux: #9a9ea6;
-    --couleur-accent: #4fd1e8;
+    --couleur-accent: #e040fb;
     --couleur-rec: #e5383b;
     --hauteur-entete: 4rem;
     --largeur-aside: 12rem;
@@ -116,6 +116,7 @@ section {
     position: relative;
     height: calc(100vh - var(--hauteur-entete));
     padding: 0;
+    text-shadow: 0 2px 8px var(--couleur-fond);
 }
 
 .hero img {
@@ -130,6 +131,7 @@ section {
     left: var(--espace);
     animation-name: apparition;
     animation-duration: 1s;
+    text-shadow: 0 2px 8px var(--couleur-fond);
 }
 
 .bouton {
@@ -144,6 +146,11 @@ section {
     display: flex;
     flex-direction: column;
     gap: var(--espace);
+}
+
+.presentation img {
+    height: 25rem;
+    object-fit: cover;
 }
 
 .cartes {
@@ -173,6 +180,7 @@ section {
     .presentation img {
         flex: 1;
         order: -1;
+        min-width: 0;
     }
 }
 
