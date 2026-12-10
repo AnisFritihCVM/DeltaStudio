@@ -214,6 +214,14 @@ aside ul {
     padding: 0;
 }
 
+.equipe-contenu section {
+    padding: 1rem 0;
+}
+
+.equipe-contenu h3 {
+    color: var(--couleur-accent);
+}
+
 @media (min-width: 768px) {
 
     .presentation {
