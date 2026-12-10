@@ -40,3 +40,55 @@ img {
 section {
     padding: 2rem var(--espace);
 }
+
+.entete {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--couleur-surface);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    min-height: var(--hauteur-entete);
+    padding: 0.5rem var(--espace);
+}
+
+.logo {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--couleur-texte);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--couleur-accent);
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: var(--couleur-texte);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.actif {
+    color: var(--couleur-accent);
+    text-decoration: underline;
+}
