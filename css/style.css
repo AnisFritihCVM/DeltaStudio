@@ -211,6 +211,7 @@ aside {
 
 aside ul {
     list-style: none;
+    padding: 0;
 }
 
 @media (min-width: 768px) {
@@ -242,7 +243,7 @@ aside ul {
 
 @media (min-width: 1200px) {
     :root {
-        --largeur-aside: 16rem
+        --largeur-aside: 16rem;
     }
 }
 
